@@ -1,0 +1,58 @@
+20:21:09 INFO Model      : google/siglip2-so400m-patch14-384
+20:21:09 INFO Mode       : FULL
+20:21:09 INFO Output     : /scratch/yw8866/rec-tmall/image_embedding/siglip2-so400m-patch14-384.npy
+20:21:09 INFO Loading valid IDs ...
+20:21:10 INFO   5,409,793 valid IDs.
+20:21:10 INFO Loading path cache from /scratch/yw8866/rec-tmall/image_embedding/image_path_cache.pkl ...
+20:21:37 INFO   5,409,793 entries.
+20:21:44 INFO   5,409,793 images to embed.
+20:21:45 INFO Device     : cuda
+20:21:45 INFO Loading model and processor ...
+20:21:45 INFO HTTP Request: HEAD https://huggingface.co/google/siglip2-so400m-patch14-384/resolve/main/processor_config.json "HTTP/1.1 404 Not Found"
+20:21:45 INFO HTTP Request: HEAD https://huggingface.co/google/siglip2-so400m-patch14-384/resolve/main/preprocessor_config.json "HTTP/1.1 307 Temporary Redirect"
+20:21:45 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/google/siglip2-so400m-patch14-384/e8e487298228002f3d8a82e0cd5c8ea9c567f57f/preprocessor_config.json "HTTP/1.1 200 OK"
+20:21:45 INFO HTTP Request: HEAD https://huggingface.co/google/siglip2-so400m-patch14-384/resolve/main/processor_config.json "HTTP/1.1 404 Not Found"
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+20:21:45 WARNING Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+20:21:45 INFO HTTP Request: HEAD https://huggingface.co/google/siglip2-so400m-patch14-384/resolve/main/preprocessor_config.json "HTTP/1.1 307 Temporary Redirect"
+20:21:45 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/google/siglip2-so400m-patch14-384/e8e487298228002f3d8a82e0cd5c8ea9c567f57f/preprocessor_config.json "HTTP/1.1 200 OK"
+20:21:45 INFO HTTP Request: GET https://huggingface.co/api/models/google/siglip2-so400m-patch14-384/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+20:21:45 INFO HTTP Request: HEAD https://huggingface.co/google/siglip2-so400m-patch14-384/resolve/main/processor_config.json "HTTP/1.1 404 Not Found"
+20:21:45 INFO HTTP Request: HEAD https://huggingface.co/google/siglip2-so400m-patch14-384/resolve/main/chat_template.json "HTTP/1.1 404 Not Found"
+20:21:45 INFO HTTP Request: HEAD https://huggingface.co/google/siglip2-so400m-patch14-384/resolve/main/chat_template.jinja "HTTP/1.1 404 Not Found"
+20:21:45 INFO HTTP Request: HEAD https://huggingface.co/google/siglip2-so400m-patch14-384/resolve/main/audio_tokenizer_config.json "HTTP/1.1 404 Not Found"
+20:21:45 INFO HTTP Request: HEAD https://huggingface.co/google/siglip2-so400m-patch14-384/resolve/main/processor_config.json "HTTP/1.1 404 Not Found"
+20:21:45 INFO HTTP Request: HEAD https://huggingface.co/google/siglip2-so400m-patch14-384/resolve/main/preprocessor_config.json "HTTP/1.1 307 Temporary Redirect"
+20:21:45 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/google/siglip2-so400m-patch14-384/e8e487298228002f3d8a82e0cd5c8ea9c567f57f/preprocessor_config.json "HTTP/1.1 200 OK"
+20:21:45 INFO HTTP Request: HEAD https://huggingface.co/google/siglip2-so400m-patch14-384/resolve/main/processor_config.json "HTTP/1.1 404 Not Found"
+20:21:45 INFO HTTP Request: HEAD https://huggingface.co/google/siglip2-so400m-patch14-384/resolve/main/preprocessor_config.json "HTTP/1.1 307 Temporary Redirect"
+20:21:45 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/google/siglip2-so400m-patch14-384/e8e487298228002f3d8a82e0cd5c8ea9c567f57f/preprocessor_config.json "HTTP/1.1 200 OK"
+20:21:45 INFO HTTP Request: HEAD https://huggingface.co/google/siglip2-so400m-patch14-384/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+20:21:45 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/google/siglip2-so400m-patch14-384/e8e487298228002f3d8a82e0cd5c8ea9c567f57f/config.json "HTTP/1.1 200 OK"
+20:21:45 INFO HTTP Request: HEAD https://huggingface.co/google/siglip2-so400m-patch14-384/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+20:21:45 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/google/siglip2-so400m-patch14-384/e8e487298228002f3d8a82e0cd5c8ea9c567f57f/tokenizer_config.json "HTTP/1.1 200 OK"
+20:21:45 INFO HTTP Request: GET https://huggingface.co/api/models/google/siglip2-so400m-patch14-384/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+20:21:45 INFO HTTP Request: GET https://huggingface.co/api/models/google/siglip2-so400m-patch14-384/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+20:21:46 INFO HTTP Request: GET https://huggingface.co/api/models/google/siglip2-so400m-patch14-384 "HTTP/1.1 200 OK"
+20:21:46 INFO HTTP Request: HEAD https://huggingface.co/google/siglip2-so400m-patch14-384/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+20:21:46 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/google/siglip2-so400m-patch14-384/e8e487298228002f3d8a82e0cd5c8ea9c567f57f/config.json "HTTP/1.1 200 OK"
+Loading weights:   0%|          | 0/888 [00:00<?, ?it/s]Loading weights:  55%|█████▌    | 490/888 [00:00<00:00, 4876.31it/s]Loading weights: 100%|██████████| 888/888 [00:00<00:00, 4879.78it/s]
+20:21:47 INFO   Encoder strategy: get_image_features()
+20:21:50 INFO Embedding dim : 1152  |  Total images: 5,409,793
+20:21:50 INFO Allocating memmap siglip2-so400m-patch14-384.npy  (5,409,793 × 1152 float32) ...
+/ext3/miniforge3/envs/py310/lib/python3.10/site-packages/PIL/Image.py:1137: UserWarning: Palette images with Transparency expressed in bytes should be converted to RGBA images
+  warnings.warn(
+/ext3/miniforge3/envs/py310/lib/python3.10/site-packages/PIL/Image.py:1137: UserWarning: Palette images with Transparency expressed in bytes should be converted to RGBA images
+  warnings.warn(
+/ext3/miniforge3/envs/py310/lib/python3.10/site-packages/PIL/Image.py:1137: UserWarning: Palette images with Transparency expressed in bytes should be converted to RGBA images
+  warnings.warn(
+/ext3/miniforge3/envs/py310/lib/python3.10/site-packages/PIL/Image.py:1137: UserWarning: Palette images with Transparency expressed in bytes should be converted to RGBA images
+  warnings.warn(
+/ext3/miniforge3/envs/py310/lib/python3.10/site-packages/PIL/Image.py:1137: UserWarning: Palette images with Transparency expressed in bytes should be converted to RGBA images
+  warnings.warn(
+/ext3/miniforge3/envs/py310/lib/python3.10/site-packages/PIL/Image.py:1137: UserWarning: Palette images with Transparency expressed in bytes should be converted to RGBA images
+  warnings.warn(
+23:44:51 INFO   5,409,787/5,409,793  failed=6  rate=444/s  eta=0.0m
+23:44:52 INFO Saving ID list (5,409,787) → siglip2-so400m-patch14-384_ids.pkl
+23:44:53 WARNING   6 images failed to load. memmap has 5409793 rows but only first 5409787 are valid. Use shape=(5409787, 1152) when loading.
+23:44:54 INFO Metadata   : /scratch/yw8866/rec-tmall/image_embedding/siglip2-so400m-patch14-384.json

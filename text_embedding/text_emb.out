@@ -1,0 +1,45 @@
+09:22:09 INFO Model      : google/siglip2-so400m-patch14-384
+09:22:09 INFO Mode       : FULL
+09:22:09 INFO Output     : /scratch/yw8866/rec-tmall/text_embedding/siglip2-so400m-patch14-384.npy
+09:22:09 INFO Parsing product file ...
+09:22:16 INFO   5,409,793 items with text.
+09:22:16 INFO Device     : cuda
+09:22:16 INFO Loading model and processor ...
+09:22:17 INFO HTTP Request: HEAD https://huggingface.co/google/siglip2-so400m-patch14-384/resolve/main/processor_config.json "HTTP/1.1 404 Not Found"
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+09:22:17 WARNING Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+09:22:17 INFO HTTP Request: HEAD https://huggingface.co/google/siglip2-so400m-patch14-384/resolve/main/preprocessor_config.json "HTTP/1.1 307 Temporary Redirect"
+09:22:17 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/google/siglip2-so400m-patch14-384/e8e487298228002f3d8a82e0cd5c8ea9c567f57f/preprocessor_config.json "HTTP/1.1 200 OK"
+09:22:17 INFO HTTP Request: HEAD https://huggingface.co/google/siglip2-so400m-patch14-384/resolve/main/processor_config.json "HTTP/1.1 404 Not Found"
+09:22:17 INFO HTTP Request: HEAD https://huggingface.co/google/siglip2-so400m-patch14-384/resolve/main/preprocessor_config.json "HTTP/1.1 307 Temporary Redirect"
+09:22:17 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/google/siglip2-so400m-patch14-384/e8e487298228002f3d8a82e0cd5c8ea9c567f57f/preprocessor_config.json "HTTP/1.1 200 OK"
+09:22:17 INFO HTTP Request: GET https://huggingface.co/api/models/google/siglip2-so400m-patch14-384/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+09:22:17 INFO HTTP Request: HEAD https://huggingface.co/google/siglip2-so400m-patch14-384/resolve/main/processor_config.json "HTTP/1.1 404 Not Found"
+09:22:17 INFO HTTP Request: HEAD https://huggingface.co/google/siglip2-so400m-patch14-384/resolve/main/chat_template.json "HTTP/1.1 404 Not Found"
+09:22:17 INFO HTTP Request: HEAD https://huggingface.co/google/siglip2-so400m-patch14-384/resolve/main/chat_template.jinja "HTTP/1.1 404 Not Found"
+09:22:17 INFO HTTP Request: HEAD https://huggingface.co/google/siglip2-so400m-patch14-384/resolve/main/audio_tokenizer_config.json "HTTP/1.1 404 Not Found"
+09:22:17 INFO HTTP Request: HEAD https://huggingface.co/google/siglip2-so400m-patch14-384/resolve/main/processor_config.json "HTTP/1.1 404 Not Found"
+09:22:17 INFO HTTP Request: HEAD https://huggingface.co/google/siglip2-so400m-patch14-384/resolve/main/preprocessor_config.json "HTTP/1.1 307 Temporary Redirect"
+09:22:17 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/google/siglip2-so400m-patch14-384/e8e487298228002f3d8a82e0cd5c8ea9c567f57f/preprocessor_config.json "HTTP/1.1 200 OK"
+09:22:17 INFO HTTP Request: HEAD https://huggingface.co/google/siglip2-so400m-patch14-384/resolve/main/processor_config.json "HTTP/1.1 404 Not Found"
+09:22:17 INFO HTTP Request: HEAD https://huggingface.co/google/siglip2-so400m-patch14-384/resolve/main/preprocessor_config.json "HTTP/1.1 307 Temporary Redirect"
+09:22:17 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/google/siglip2-so400m-patch14-384/e8e487298228002f3d8a82e0cd5c8ea9c567f57f/preprocessor_config.json "HTTP/1.1 200 OK"
+09:22:17 INFO HTTP Request: HEAD https://huggingface.co/google/siglip2-so400m-patch14-384/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+09:22:17 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/google/siglip2-so400m-patch14-384/e8e487298228002f3d8a82e0cd5c8ea9c567f57f/config.json "HTTP/1.1 200 OK"
+09:22:17 INFO HTTP Request: HEAD https://huggingface.co/google/siglip2-so400m-patch14-384/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+09:22:17 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/google/siglip2-so400m-patch14-384/e8e487298228002f3d8a82e0cd5c8ea9c567f57f/tokenizer_config.json "HTTP/1.1 200 OK"
+09:22:17 INFO HTTP Request: GET https://huggingface.co/api/models/google/siglip2-so400m-patch14-384/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+09:22:17 INFO HTTP Request: GET https://huggingface.co/api/models/google/siglip2-so400m-patch14-384/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+09:22:19 INFO HTTP Request: GET https://huggingface.co/api/models/google/siglip2-so400m-patch14-384 "HTTP/1.1 200 OK"
+09:22:19 INFO HTTP Request: HEAD https://huggingface.co/google/siglip2-so400m-patch14-384/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+09:22:19 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/google/siglip2-so400m-patch14-384/e8e487298228002f3d8a82e0cd5c8ea9c567f57f/config.json "HTTP/1.1 200 OK"
+Loading weights:   0%|          | 0/888 [00:00<?, ?it/s]Loading weights:  50%|████▉     | 443/888 [00:00<00:00, 4416.32it/s]Loading weights: 100%|█████████▉| 885/888 [00:00<00:00, 4414.61it/s]Loading weights: 100%|██████████| 888/888 [00:00<00:00, 4424.74it/s]
+09:22:20 INFO   Encoder strategy: get_text_features()
+09:22:22 INFO Embedding dim : 1152  |  Total items: 5,409,793
+09:22:22 INFO Allocating memmap siglip2-so400m-patch14-384.npy  (5,409,793 × 1152 float32) ...
+09:26:41 INFO   1,600,000/5,409,793  rate=6186/s  eta=10.3m
+09:31:00 INFO   3,200,000/5,409,793  rate=6178/s  eta=6.0m
+09:35:21 INFO   4,800,000/5,409,793  rate=6166/s  eta=1.6m
+09:37:00 INFO   5,409,793/5,409,793  rate=6163/s  eta=0.0m
+09:37:00 INFO Saving ID list (5,409,793) → siglip2-so400m-patch14-384_ids.pkl
+09:37:02 INFO Metadata   : /scratch/yw8866/rec-tmall/text_embedding/siglip2-so400m-patch14-384.json

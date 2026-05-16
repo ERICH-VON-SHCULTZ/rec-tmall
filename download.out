@@ -1,0 +1,94 @@
+10:11:31 INFO Parsing product file...
+10:11:43 INFO   Total items with image URL: 8,133,462
+10:11:45 INFO   Archived in squashFS       : 4,848,423
+10:11:45 INFO   Permanent failures to skip : 2,484,205
+10:12:02 INFO   Subfolders created         : 81 (0485–0565, ≤10,000 images each)
+10:14:29 INFO   Already on disk            : 0
+10:14:29 INFO   To download                : 800,834
+10:16:36 INFO   Progress: 10,000/800,834 (1.2%)  ok=10,000  failed=0
+10:18:26 INFO   Progress: 20,000/800,834 (2.5%)  ok=20,000  failed=0
+10:20:17 INFO   Progress: 30,000/800,834 (3.7%)  ok=30,000  failed=0
+10:22:08 INFO   Progress: 40,000/800,834 (5.0%)  ok=40,000  failed=0
+10:23:58 INFO   Progress: 50,000/800,834 (6.2%)  ok=50,000  failed=0
+10:25:50 INFO   Progress: 60,000/800,834 (7.5%)  ok=60,000  failed=0
+10:27:42 INFO   Progress: 70,000/800,834 (8.7%)  ok=70,000  failed=0
+10:29:28 INFO   Progress: 80,000/800,834 (10.0%)  ok=80,000  failed=0
+10:30:51 INFO   Progress: 90,000/800,834 (11.2%)  ok=90,000  failed=0
+10:32:13 INFO   Progress: 100,000/800,834 (12.5%)  ok=100,000  failed=0
+10:33:35 INFO   Progress: 110,000/800,834 (13.7%)  ok=110,000  failed=0
+10:34:54 INFO   Progress: 120,000/800,834 (15.0%)  ok=120,000  failed=0
+10:36:03 INFO   Progress: 130,000/800,834 (16.2%)  ok=127,645  failed=2,355
+10:37:04 INFO   Progress: 140,000/800,834 (17.5%)  ok=134,488  failed=5,512
+10:38:09 INFO   Progress: 150,000/800,834 (18.7%)  ok=140,523  failed=9,477
+10:39:14 INFO   Progress: 160,000/800,834 (20.0%)  ok=147,018  failed=12,982
+10:40:19 INFO   Progress: 170,000/800,834 (21.2%)  ok=152,942  failed=17,058
+10:41:23 INFO   Progress: 180,000/800,834 (22.5%)  ok=159,051  failed=20,949
+10:42:32 INFO   Progress: 190,000/800,834 (23.7%)  ok=163,909  failed=26,091
+10:43:36 INFO   Progress: 200,000/800,834 (25.0%)  ok=170,016  failed=29,984
+10:44:37 INFO   Progress: 210,000/800,834 (26.2%)  ok=176,973  failed=33,027
+10:45:39 INFO   Progress: 220,000/800,834 (27.5%)  ok=183,705  failed=36,295
+10:46:41 INFO   Progress: 230,000/800,834 (28.7%)  ok=190,468  failed=39,532
+10:47:49 INFO   Progress: 240,000/800,834 (30.0%)  ok=196,535  failed=43,465
+10:48:52 INFO   Progress: 250,000/800,834 (31.2%)  ok=203,738  failed=46,262
+10:49:53 INFO   Progress: 260,000/800,834 (32.5%)  ok=210,656  failed=49,344
+10:51:09 INFO   Progress: 270,000/800,834 (33.7%)  ok=216,984  failed=53,016
+10:52:33 INFO   Progress: 280,000/800,834 (35.0%)  ok=224,631  failed=55,369
+10:54:03 INFO   Progress: 290,000/800,834 (36.2%)  ok=230,381  failed=59,619
+10:55:28 INFO   Progress: 300,000/800,834 (37.5%)  ok=237,751  failed=62,249
+10:56:34 INFO   Progress: 310,000/800,834 (38.7%)  ok=245,145  failed=64,855
+10:57:35 INFO   Progress: 320,000/800,834 (40.0%)  ok=251,302  failed=68,698
+10:58:37 INFO   Progress: 330,000/800,834 (41.2%)  ok=258,122  failed=71,878
+10:59:40 INFO   Progress: 340,000/800,834 (42.5%)  ok=265,184  failed=74,816
+11:00:41 INFO   Progress: 350,000/800,834 (43.7%)  ok=272,267  failed=77,733
+11:01:43 INFO   Progress: 360,000/800,834 (45.0%)  ok=279,718  failed=80,282
+11:02:43 INFO   Progress: 370,000/800,834 (46.2%)  ok=286,813  failed=83,187
+11:03:49 INFO   Progress: 380,000/800,834 (47.5%)  ok=293,629  failed=86,371
+11:04:54 INFO   Progress: 390,000/800,834 (48.7%)  ok=299,640  failed=90,360
+11:06:02 INFO   Progress: 400,000/800,834 (49.9%)  ok=305,157  failed=94,843
+11:07:21 INFO   Progress: 410,000/800,834 (51.2%)  ok=312,299  failed=97,701
+11:09:25 INFO   Progress: 420,000/800,834 (52.4%)  ok=318,055  failed=101,945
+11:11:22 INFO   Progress: 430,000/800,834 (53.7%)  ok=325,068  failed=104,932
+11:13:16 INFO   Progress: 440,000/800,834 (54.9%)  ok=331,894  failed=108,106
+11:15:06 INFO   Progress: 450,000/800,834 (56.2%)  ok=338,235  failed=111,765
+11:17:02 INFO   Progress: 460,000/800,834 (57.4%)  ok=344,629  failed=115,371
+11:18:56 INFO   Progress: 470,000/800,834 (58.7%)  ok=351,323  failed=118,677
+11:20:53 INFO   Progress: 480,000/800,834 (59.9%)  ok=357,821  failed=122,179
+11:22:59 INFO   Progress: 490,000/800,834 (61.2%)  ok=365,175  failed=124,825
+11:25:01 INFO   Progress: 500,000/800,834 (62.4%)  ok=372,166  failed=127,834
+11:26:59 INFO   Progress: 510,000/800,834 (63.7%)  ok=379,147  failed=130,853
+11:29:00 INFO   Progress: 520,000/800,834 (64.9%)  ok=386,061  failed=133,939
+11:31:04 INFO   Progress: 530,000/800,834 (66.2%)  ok=391,410  failed=138,590
+11:33:06 INFO   Progress: 540,000/800,834 (67.4%)  ok=397,275  failed=142,725
+11:35:03 INFO   Progress: 550,000/800,834 (68.7%)  ok=402,869  failed=147,131
+11:37:06 INFO   Progress: 560,000/800,834 (69.9%)  ok=409,908  failed=150,092
+11:39:05 INFO   Progress: 570,000/800,834 (71.2%)  ok=416,108  failed=153,892
+11:41:07 INFO   Progress: 580,000/800,834 (72.4%)  ok=422,889  failed=157,111
+11:43:08 INFO   Progress: 590,000/800,834 (73.7%)  ok=429,277  failed=160,723
+11:45:13 INFO   Progress: 600,000/800,834 (74.9%)  ok=435,160  failed=164,840
+11:47:19 INFO   Progress: 610,000/800,834 (76.2%)  ok=442,173  failed=167,827
+11:48:59 INFO   Progress: 620,000/800,834 (77.4%)  ok=447,954  failed=172,046
+11:51:01 INFO   Progress: 630,000/800,834 (78.7%)  ok=454,210  failed=175,790
+11:53:02 INFO   Progress: 640,000/800,834 (79.9%)  ok=461,476  failed=178,524
+11:55:04 INFO   Progress: 650,000/800,834 (81.2%)  ok=468,495  failed=181,505
+11:57:11 INFO   Progress: 660,000/800,834 (82.4%)  ok=475,513  failed=184,487
+11:59:15 INFO   Progress: 670,000/800,834 (83.7%)  ok=481,526  failed=188,474
+12:01:20 INFO   Progress: 680,000/800,834 (84.9%)  ok=488,335  failed=191,665
+12:03:23 INFO   Progress: 690,000/800,834 (86.2%)  ok=493,665  failed=196,335
+12:05:24 INFO   Progress: 700,000/800,834 (87.4%)  ok=499,343  failed=200,657
+12:07:25 INFO   Progress: 710,000/800,834 (88.7%)  ok=505,487  failed=204,513
+12:09:25 INFO   Progress: 720,000/800,834 (89.9%)  ok=511,916  failed=208,084
+12:11:20 INFO   Progress: 730,000/800,834 (91.2%)  ok=518,340  failed=211,660
+12:13:25 INFO   Progress: 740,000/800,834 (92.4%)  ok=524,054  failed=215,946
+12:15:27 INFO   Progress: 750,000/800,834 (93.7%)  ok=530,312  failed=219,688
+12:17:28 INFO   Progress: 760,000/800,834 (94.9%)  ok=535,413  failed=224,587
+12:19:32 INFO   Progress: 770,000/800,834 (96.1%)  ok=540,330  failed=229,670
+12:21:40 INFO   Progress: 780,000/800,834 (97.4%)  ok=546,974  failed=233,026
+12:23:49 INFO   Progress: 790,000/800,834 (98.6%)  ok=553,470  failed=236,530
+12:25:54 INFO   Progress: 800,000/800,834 (99.9%)  ok=560,702  failed=239,298
+12:26:03 INFO   Progress: 800,834/800,834 (100.0%)  ok=561,370  failed=239,464
+12:26:03 INFO ============================================================
+12:26:03 INFO Done.  Downloaded: 561,370  |  Failed: 239,464
+12:26:03 INFO   Failure breakdown:
+12:26:03 INFO     HTTP 400                                     :  239,463  (29.9%)
+12:26:03 INFO     HTTP 404                                     :        1  (0.0%)
+12:26:03 INFO Failed item IDs written to: /scratch/yw8866/rec-tmall/failed_downloads.txt

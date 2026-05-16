@@ -1,0 +1,70 @@
+10:27:05 INFO Loading metadata ...
+10:27:05 INFO   Image embeddings : 5,409,787 items  dim=1152
+10:27:05 INFO   Text  embeddings : 5,409,793  items  dim=1152
+10:27:05 INFO Loading ID lists ...
+10:27:13 INFO   Shared IDs : 5,409,787  (img-only=0  txt-only=6)
+10:27:14 INFO Sampling 100,000 shared IDs ...
+10:27:14 INFO Loading image embeddings from memmap ...
+10:29:59 INFO   Loaded (100000, 1152)  (164.7s)
+10:29:59 INFO Loading text embeddings from memmap ...
+10:33:02 INFO   Loaded (100000, 1152)  (183.3s)
+10:33:02 INFO 
+── Embedding statistics ──────────────────────────────────────
+10:33:15 INFO   [image]  NaN=0  Inf=0  zero=0  norm mean=16.2716±2.4308  emb mean=-0.0143  std=0.4845
+10:33:28 INFO   [text ]  NaN=0  Inf=0  zero=0  norm mean=36.0552±3.8500  emb mean=0.0101  std=1.0683
+10:33:28 INFO 
+── Cross-modal similarity (probe size=5,000) ─────────────
+10:33:29 INFO   Similarity matrix computed (0.6s)
+10:33:29 INFO   Diagonal   (matched pairs) : mean=0.1648  std=0.0339  min=0.0360  max=0.3177
+10:33:30 INFO   Off-diag   (random pairs)  : mean=0.0034  std=0.0497  min=-0.2883  max=0.2775
+10:33:30 INFO   Alignment gap (diag-offdiag mean): 0.1615
+10:33:30 INFO   Matched pairs with sim > 0 : 100.0%
+10:33:30 INFO   Diagonal percentiles [10,25,50,75,90]: 0.1214  0.1436  0.1648  0.1875  0.2078
+10:33:30 INFO 
+── Retrieval accuracy (probe=5,000) ───────────────────────
+10:33:30 INFO   Image → Text retrieval:
+10:33:30 INFO     Recall@ 1 = 62.80%
+10:33:30 INFO     Recall@ 5 = 84.82%
+10:33:30 INFO     Recall@10 = 89.74%
+10:33:30 INFO   Text → Image retrieval:
+10:33:30 INFO     Recall@ 1 = 58.58%
+10:33:30 INFO     Recall@ 5 = 82.66%
+10:33:30 INFO     Recall@10 = 88.22%
+10:33:30 INFO 
+── Intra-modal similarity (sanity check, probe=5,000) ─────
+10:33:34 INFO   [image] off-diag mean=0.4761  std=0.1009  max=1.0000
+10:33:42 INFO   [text ] off-diag mean=0.6271  std=0.0924  max=1.0000
+10:33:42 INFO 
+── Nearest-neighbour examples (top-5 text matches for 5 random images) ─
+10:33:42 INFO   item 2693945  (matched text rank=26)
+10:33:42 INFO     1. 1226311  sim=0.1663
+10:33:42 INFO     2. 3927340  sim=0.1611
+10:33:42 INFO     3. 2091142  sim=0.1611
+10:33:42 INFO     4. 4959320  sim=0.1570
+10:33:42 INFO     5. 5089790  sim=0.1556
+10:33:42 INFO   item 4965055  (matched text rank=1)
+10:33:42 INFO     1. 4965055  sim=0.1328 ← correct
+10:33:42 INFO     2. 3402993  sim=0.1232
+10:33:42 INFO     3. 7306613  sim=0.1020
+10:33:42 INFO     4. 4821899  sim=0.0965
+10:33:42 INFO     5. 7102896  sim=0.0954
+10:33:42 INFO   item 5104347  (matched text rank=1)
+10:33:42 INFO     1. 5104347  sim=0.1852 ← correct
+10:33:42 INFO     2. 3974678  sim=0.1482
+10:33:42 INFO     3. 5367660  sim=0.1468
+10:33:42 INFO     4. 4754937  sim=0.1296
+10:33:42 INFO     5. 4655594  sim=0.1277
+10:33:42 INFO   item 793053  (matched text rank=7)
+10:33:42 INFO     1. 7247280  sim=0.1947
+10:33:42 INFO     2. 6157710  sim=0.1733
+10:33:42 INFO     3. 1198470  sim=0.1683
+10:33:42 INFO     4. 1347129  sim=0.1606
+10:33:42 INFO     5. 5978427  sim=0.1598
+10:33:42 INFO   item 8023045  (matched text rank=1)
+10:33:42 INFO     1. 8023045  sim=0.1937 ← correct
+10:33:42 INFO     2. 7603271  sim=0.1518
+10:33:42 INFO     3. 8122172  sim=0.1512
+10:33:42 INFO     4. 3870955  sim=0.1459
+10:33:42 INFO     5. 1409840  sim=0.1444
+10:33:42 INFO 
+Done.

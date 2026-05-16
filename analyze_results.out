@@ -1,0 +1,92 @@
+============================================================
+Analyzing log files (user-item interactions)...
+============================================================
+  Reading tianchi_2014002_rec_tmall_log_parta.txt ...
+  Reading tianchi_2014002_rec_tmall_log_partb.txt ...
+  Reading tianchi_2014002_rec_tmall_log_partc.txt ...
+
+[Log] Total interaction rows : 1,333,729,303
+[Log] Unique users            : 9,774,184
+[Log] Unique items (in log)   : 8,133,507
+[Log] Malformed rows skipped  : 0
+
+[Log] Behavior type distribution:
+  click               :   1,248,547,063  (93.61%)
+  cart                :      40,155,179  (3.01%)
+  collect             :      32,399,427  (2.43%)
+  alipay              :      12,627,634  (0.95%)
+
+[Log] Per-user total interaction count statistics:
+  min    : 1
+  max    : 493,045
+  mean   : 136.45
+  median : 82.00
+  stdev  : 300.02
+  p25    : 40
+  p75    : 162
+  p90    : 298
+  p99    : 863
+
+[Log] Distribution of total interactions per user:
+  Bin              #Users   %Users
+  1                14,166    0.14%
+  2-5             110,673    1.13%
+  6-10            234,659    2.40%
+  11-20           642,892    6.58%
+  21-50         2,137,247   21.87%
+  51-100        2,533,096   25.92%
+  101-200       2,272,583   23.25%
+  201-500       1,475,107   15.09%
+  501-1000        286,921    2.94%
+  1001-5000        66,218    0.68%
+  5001+               622    0.01%
+
+[Log] Per-user behavior-type counts (mean across users who have that behavior):
+  alipay
+    users with this behavior: 4,333,579  (44.34%)
+    mean=2.91  median=2.0  max=6,187  p90=6
+  cart
+    users with this behavior: 5,736,340  (58.69%)
+    mean=7.00  median=3.0  max=3,303  p90=16
+  click
+    users with this behavior: 9,774,184  (100.00%)
+    mean=127.74  median=76.0  max=493,045  p90=279
+  collect
+    users with this behavior: 4,147,148  (42.43%)
+    mean=7.81  median=3.0  max=2,521  p90=17
+
+============================================================
+Analyzing product file...
+============================================================
+[Product] Total product rows         : 8,133,507
+[Product] Unique items               : 8,133,507
+[Product] Items with image URL       : 8,133,462
+[Product] Unique categories          : 8,116
+[Product] Unique brands              : 89,366
+[Product] Unique sellers             : 86,799
+[Product] Malformed rows             : 0
+
+[Coverage] Items in log & product    : 8,133,507
+[Coverage] Items in log only         : 0
+[Coverage] Items in product only     : 0
+[Coverage] Log items with image      : 8,133,462  (100.00%)
+
+============================================================
+Analyzing review file...
+============================================================
+[Review] Total reviews               : 11,224,814
+[Review] Unique items reviewed       : 5,071,049
+[Review] Unique users who reviewed   : 7,350,848
+[Review] Malformed rows              : 0
+
+============================================================
+SUMMARY
+============================================================
+  Users (log)            : 9,774,184
+  Items (log)            : 8,133,507
+  Items (product file)   : 8,133,507
+  Items with picture URL : 8,133,462
+  Total interactions     : 1,333,729,303
+  Behavior types         : 4  -> ['click', 'alipay', 'cart', 'collect']
+  Reviews                : 11,224,814
+============================================================

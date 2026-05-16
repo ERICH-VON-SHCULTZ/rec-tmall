@@ -1,0 +1,20 @@
+Loading valid IDs from /scratch/yw8866/rec-tmall/image_sqf/all_ids.txt ...
+  5,409,793 valid IDs loaded.
+
+  tianchi_2014001_rec_tmall_product.txt
+    kept=5,409,793  skipped=2,723,714  total=8,133,507  (66.5% retained)
+    -> /scratch/yw8866/rec-tmall/valid_data/tianchi_2014001_rec_tmall_product.txt
+  tianchi_2014002_rec_tmall_log_parta.txt
+    kept=370,450,743  skipped=79,549,257  total=450,000,000  (82.3% retained)
+    -> /scratch/yw8866/rec-tmall/valid_data/tianchi_2014002_rec_tmall_log_parta.txt
+  tianchi_2014002_rec_tmall_log_partb.txt
+    kept=370,275,424  skipped=79,724,576  total=450,000,000  (82.3% retained)
+    -> /scratch/yw8866/rec-tmall/valid_data/tianchi_2014002_rec_tmall_log_partb.txt
+  tianchi_2014002_rec_tmall_log_partc.txt
+    kept=356,826,649  skipped=76,902,654  total=433,729,303  (82.3% retained)
+    -> /scratch/yw8866/rec-tmall/valid_data/tianchi_2014002_rec_tmall_log_partc.txt
+  tianchi_2014003_rec_tmall_review.txt
+    kept=8,285,587  skipped=2,939,227  total=11,224,814  (73.8% retained)
+    -> /scratch/yw8866/rec-tmall/valid_data/tianchi_2014003_rec_tmall_review.txt
+
+Done.

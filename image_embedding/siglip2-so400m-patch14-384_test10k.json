@@ -1,0 +1,10 @@
+{
+  "model": "google/siglip2-so400m-patch14-384",
+  "test_mode": true,
+  "n_images": 10000,
+  "embed_dim": 1152,
+  "dtype": "float32",
+  "npy_file": "/scratch/yw8866/rec-tmall/image_embedding/siglip2-so400m-patch14-384_test10k.npy",
+  "ids_file": "/scratch/yw8866/rec-tmall/image_embedding/siglip2-so400m-patch14-384_test10k_ids.pkl",
+  "load_hint": "import numpy as np, pickle\nemb = np.memmap('/scratch/yw8866/rec-tmall/image_embedding/siglip2-so400m-patch14-384_test10k.npy', dtype='float32', mode='r', shape=(10000, 1152))\nids = pickle.load(open('/scratch/yw8866/rec-tmall/image_embedding/siglip2-so400m-patch14-384_test10k_ids.pkl', 'rb'))"
+}

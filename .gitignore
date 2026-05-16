@@ -1,0 +1,18 @@
+# Large raw data files
+tianchi_*.txt
+valid_data/tianchi_*.txt
+
+# Large binary / embedding files
+*.npy
+*.pkl
+
+# Image archives
+*.sqf
+
+# Zip archives
+*.zip
+
+# TensorFlow records
+*.tfrecord.gz
+tfrecords/
+tfrecords_mb/
